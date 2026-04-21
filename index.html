@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plastic Usage Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Plastic Usage Tracker</h1>
+      <p>Track your daily plastic use, check weekly and monthly progress, and reduce waste step by step.</p>
+    </header>
+
+    <section class="form-section">
+      <h2>Add Daily Usage</h2>
+      <div class="form-grid">
+        <input type="date" id="date" />
+        <input type="number" id="amount" placeholder="Plastic amount in grams" />
+        <input type="text" id="note" placeholder="Example: bottle, bag, wrapper" />
+        <button onclick="addEntry()">Add Entry</button>
+      </div>
+    </section>
+
+    <section class="summary-section">
+      <div class="card">
+        <h3>Weekly Usage</h3>
+        <p id="weeklyTotal">0 g</p>
+        <div class="progress-bar">
+          <div class="progress" id="weeklyProgress"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Monthly Usage</h3>
+        <p id="monthlyTotal">0 g</p>
+        <div class="progress-bar">
+          <div class="progress" id="monthlyProgress"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Average Per Entry</h3>
+        <p id="averageUsage">0 g</p>
+      </div>
+    </section>
+
+    <section class="history-section">
+      <h2>Usage History</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Amount (g)</th>
+            <th>Note</th>
+          </tr>
+        </thead>
+        <tbody id="historyTable"></tbody>
+      </table>
+    </section>
+
+    <section class="tips-section">
+      <h2>Reduction Tips</h2>
+      <ul id="tipsList">
+        <li>Use a cloth bag instead of plastic bags.</li>
+        <li>Carry a reusable water bottle.</li>
+        <li>Avoid single-use straws and cups.</li>
+        <li>Choose products with less packaging.</li>
+        <li>Reuse containers whenever possible.</li>
+      </ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
